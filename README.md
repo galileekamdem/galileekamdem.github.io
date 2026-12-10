@@ -1,27 +1,26 @@
-# Portfolio — Kevin Kamdem
+﻿# Portfolio — Kevin Kamdem
 
 Portfolio professionnel statique de Kevin Kamdem, aspirant Cloud Engineer et développeur informatique.
 
 ## Aperçu
 
 Le site présente :
-
-- l'identité professionnelle ;
-- une présentation des objectifs d'apprentissage ;
-- les compétences acquises, en cours d'apprentissage et à explorer ;
-- les projets réalisés ou à venir ;
-- les formations et certifications lorsque les informations seront disponibles ;
-- les moyens de contact.
+- Mon identité professionnelle.
+- Mes objectifs d'apprentissage.
+- Mes compétences acquises et en cours d'apprentissage.
+- Mes projets réalisés.
+- Mes formations et certifications.
+- Mes moyens de contact.
 
 ## Technologies
 
-- HTML5 sémantique
+- HTML5
 - CSS3
-- JavaScript vanilla
+- JavaScript
 - Git et GitHub
 - GitHub Pages
 
-## Structure
+## Structure du projet
 
 ```text
 portfolio-kevin/
@@ -32,62 +31,55 @@ portfolio-kevin/
 │   └── script.js
 ├── assets/
 │   ├── images/
-│   └── icons/
+│   ├── icons/
+│   └── documents/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
 ├── README.md
 ├── .gitignore
+├── .nojekyll
 └── LICENSE
 ```
 
 ## Utilisation locale
 
-Ouvrir le dossier `portfolio-kevin` dans VS Code puis lancer un serveur local :
+Depuis le dossier du projet, lancer :
 
-```powershell
-cd portfolio-kevin
+```bash
 python -m http.server 8000
 ```
 
-Puis visiter `http://localhost:8000`.
+Puis ouvrir : http://localhost:8000
 
 ## Personnalisation
 
-- Modifier les informations principales dans `index.html`.
-- Ajuster les couleurs et l'apparence dans `css/style.css`.
-- Ajouter ou modifier les compétences, projets et certifications dans les tableaux JavaScript de `js/script.js`.
-- Ajouter une adresse e-mail réelle dans les sections correspondantes lorsque celle-ci sera confirmée.
-- Ajouter des liens LinkedIn uniquement lorsqu'ils auront été fournis.
+- Modifier les informations dans `index.html`.
+- Modifier le style dans `css/style.css`.
+- Modifier les interactions dans `js/script.js`.
+- Ajouter les images et documents dans `assets/`.
 
 ## Formulaire de contact
 
-Le formulaire est une interface de démonstration. Aucun backend ou service tiers n'est configuré. Il ne prétend pas envoyer de messages avant cette configuration.
+Le formulaire est une interface de démonstration. Aucun backend ou service tiers n'est configuré pour l'envoi réel des messages.
 
 ## Déploiement GitHub Pages
 
-1. Créer un repository GitHub vide.
-2. Initialiser et publier le projet :
+Le projet utilise GitHub Actions pour automatiser le déploiement.
 
-```powershell
-git init
-git add .
-git commit -m "Initial commit: portfolio structure"
-git branch -M main
-git remote add origin https://github.com/galileekamdem/NOM-DU-REPOSITORY.git
-git push -u origin main
-```
+Le workflow se trouve dans :
 
-3. Dans GitHub, ouvrir **Settings > Pages**.
-4. Sélectionner **Deploy from a branch**.
-5. Choisir `main` et `/ (root)`.
-6. Attendre la génération du site.
+`.github/workflows/deploy.yml`
 
-L'URL aura généralement la forme :
-`https://galileekamdem.github.io/NOM-DU-REPOSITORY/`
+Chaque push sur la branche `main` déclenche le processus de déploiement.
 
-Ce dépôt peut utiliser GitHub Actions : le workflow `.github/workflows/deploy.yml` publie automatiquement le contenu statique sur GitHub Pages lors d'un push sur `main`.
+URL du portfolio :
+
+https://galileekamdem.github.io/
 
 ## Auteur
 
-**Kevin Maruis Kamdem** — connu professionnellement sous le nom de **Kevin Kamdem**.
+**Kevin Maruis Kamdem**
 
 - GitHub : https://github.com/galileekamdem
-- LinkedIn : https://www.linkedin.com/in/kevin-maruis-kamdem/
+- LinkedIn : https://www.linkedin.com/in/kevin-maruis-kamdem
