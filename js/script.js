@@ -1,79 +1,29 @@
 "use strict";
 
 const skills = [
-  {
-    category: "Programming",
-    items: [
-      { name: "HTML5", status: "learning" },
-      { name: "CSS3", status: "learning" },
-      { name: "JavaScript", status: "learning" },
-      { name: "Python", status: "exploring" }
-    ]
-  },
-  {
-    category: "Cloud Computing",
-    items: [
-      { name: "Cloud concepts", status: "learning" },
-      { name: "Networking fundamentals", status: "learning" },
-      { name: "Linux", status: "learning" },
-      { name: "AWS", status: "exploring" }
-    ]
-  },
-  {
-    category: "Operating Systems",
-    items: [
-      { name: "Windows", status: "acquired" },
-      { name: "Linux", status: "learning" }
-    ]
-  },
-  {
-    category: "DevOps & Tools",
-    items: [
-      { name: "VS Code", status: "learning" },
-      { name: "Git", status: "learning" },
-      { name: "GitHub", status: "learning" }
-    ]
-  }
+  { category: "AWS Cloud", items: ["EC2","S3","VPC","IAM","Lambda","API Gateway","DynamoDB","RDS","CloudFormation","CDK","ECS","EKS","SQS","SNS","Kinesis","QuickSight"].map(name => ({ name, status: "learning" })) },
+  { category: "DevOps & Infrastructure as Code", items: ["Terraform","CloudFormation","GitHub Actions","AWS CodePipeline","Docker","Kubernetes","Vagrant"].map(name => ({ name, status: "learning" })) },
+  { category: "Programming", items: ["Python","Bash","JavaScript","TypeScript"].map(name => ({ name, status: "learning" })) },
+  { category: "Backend Development", items: ["Django","Django Ninja","FastAPI","Express.js"].map(name => ({ name, status: "exploring" })) },
+  { category: "Frontend Development", items: ["React.js","React Router v7","Vite","ShadCN UI"].map(name => ({ name, status: "exploring" })) },
+  { category: "Data Engineering & Analytics", items: ["AWS Athena","AWS Glue","AWS SageMaker","Amazon QuickSight"].map(name => ({ name, status: "learning" })) },
+  { category: "Version Control", items: ["Git","GitHub"].map(name => ({ name, status: "learning" })) }
 ];
 
 const projects = [
-  {
-    name: "Portfolio personnel",
-    status: "Projet en cours",
-    description: "Site portfolio personnel conçu en HTML, CSS et JavaScript pour présenter mon parcours et mes compétences.",
-    technologies: ["HTML5", "CSS3", "JavaScript"],
-    repository: null,
-    demo: null,
-    initial: "KK"
-  },
-  {
-    name: "Projet Cloud",
-    status: "À venir",
-    description: "Projet provisoire dédié à la mise en pratique des concepts Cloud. Le dépôt sera ajouté lorsqu’il sera confirmé.",
-    technologies: ["Cloud", "À définir"],
-    repository: null,
-    demo: null,
-    initial: "C"
-  },
-  {
-    name: "Projet logiciel",
-    status: "À venir",
-    description: "Projet provisoire de développement logiciel. Les technologies et fonctionnalités seront renseignées lors de sa création.",
-    technologies: ["À définir"],
-    repository: null,
-    demo: null,
-    initial: "DEV"
-  }
+  { name:"Data Engineering on AWS", status:"Projet documenté", description:"Pipeline serverless d'ingestion, de transformation, de catalogage et d'analyse de données.", architecture:"CSV vers S3, déclenchement EventBridge, traitement Lambda, catalogage Glue puis requêtes Athena.", technologies:["S3","Lambda","EventBridge","Glue","Athena","Python"], repository:"https://github.com/galileekamdem/data_Ingineer", initial:"DE" },
+  { name:"Real-Time Clickstream Analytics", status:"Projet documenté", description:"Architecture de traitement et d'analyse de données comportementales en temps réel.", architecture:"API Gateway reçoit les événements, Kinesis transporte les flux, Lambda transforme les données, S3 les conserve et Athena/QuickSight les analysent.", technologies:["Kinesis","Lambda","S3","Athena","QuickSight","Python"], repository:"https://github.com/galileekamdem/Real-Time-Clickstream-Analytics-Serverless-Architecture", initial:"RT" },
+  { name:"AWS Employee Directory — High Availability", status:"Projet documenté", description:"Architecture AWS conçue pour la haute disponibilité, la résilience et la montée en charge.", architecture:"ALB, groupes Auto Scaling, EC2 sur plusieurs zones, DynamoDB et surveillance CloudWatch.", technologies:["EC2","ALB","Auto Scaling","VPC","DynamoDB","IAM","CloudWatch","SNS","CloudFormation"], repository:"https://github.com/galileekamdem/Configurer-la-haute-disponibilit-pour-votre-App", initial:"HA" },
+  { name:"AWS VPC Networking", status:"Projet documenté", description:"Infrastructure réseau AWS avec séparation des sous-réseaux publics et privés.", architecture:"VPC /16, sous-réseau public avec Internet Gateway, sous-réseau privé avec NAT Gateway et tables de routage.", technologies:["VPC","Subnets","Internet Gateway","NAT Gateway","Route Tables"], repository:"https://github.com/galileekamdem/cr-ation-d-un-VPC-et-2-sous-r-seaux-public-priv-IGW-et-NAT-Gateway", initial:"VPC" },
+  { name:"AWS Application Security", status:"Laboratoire pratique", description:"Laboratoire de sécurisation d'une application à travers plusieurs services AWS.", architecture:"WordPress sur EC2 derrière un ALB avec RDS, WAF, Secrets Manager, Inspector, Security Hub et AWS Config.", technologies:["EC2","CloudFormation","WAF","Secrets Manager","Inspector","IAM","Config","Security Hub"], repository:"https://github.com/galileekamdem/S-curiser-une-application-avec-plusieurs-services-AWS", initial:"SEC" },
+  { name:"S3 Static Website Hosting with CloudFront", status:"Laboratoire pratique", description:"Hébergement d'un site web statique avec Amazon S3 et CloudFront.", architecture:"Création du bucket, configuration statique, synchronisation des fichiers et distribution CloudFront.", technologies:["S3","CloudFront","IAM","Terraform","AWS CLI"], repository:"https://github.com/galileekamdem/AWS_S3_Static_Website_Hosting_with_CloudFront", initial:"CDN" },
+  { name:"Start Your Docker Journey", status:"Travaux pratiques", description:"Laboratoire autour des fondamentaux de Docker.", architecture:"Travaux pratiques issus du parcours d'introduction à Docker.", technologies:["Docker"], repository:"https://github.com/galileekamdem/Start-your-docker-journey", initial:"DOCK" }
 ];
 
 const certifications = [
-  {
-    name: "Formation à renseigner",
-    organization: "Organisme à renseigner",
-    date: "Date à renseigner",
-    description: "Informations provisoires — aucun diplôme ou certification non confirmé.",
-    verification: null
-  }
+  { name:"AWS Cloud Technical Essentials", organization:"Amazon Web Services", date:"Date non confirmée", description:"Certification à afficher avec le lien de vérification après confirmation.", verification:null },
+  { name:"AWS Educate — Introduction to Generative AI", organization:"AWS Educate", date:"Date non confirmée", description:"Certification à afficher avec le lien de vérification après confirmation.", verification:null },
+  { name:"Passeport Numérique — 10.000 Codeurs", organization:"10.000 Codeurs", date:"Date non confirmée", description:"Certification à afficher avec le lien de vérification après confirmation.", verification:null }
 ];
 
 function escapeHtml(value) {
@@ -86,7 +36,7 @@ function escapeHtml(value) {
 }
 
 function renderSkills() {
-  const grid = document.queryElementById("skills-grid");
+  const grid = document.getElementById("skills-grid");
   if (!grid) return;
 
   grid.innerHTML = skills.map(category => `
@@ -114,6 +64,7 @@ function renderProjects() {
         <p class="project-status">${escapeHtml(project.status)}</p>
         <h3>${escapeHtml(project.name)}</h3>
         <p>${escapeHtml(project.description)}</p>
+        <p class="project-architecture">${escapeHtml(project.architecture || "")}</p>
         <div class="project-tags">
           ${project.technologies.map(tech => `<span>${escapeHtml(tech)}</span>`).join("")}
         </div>
@@ -236,6 +187,7 @@ renderSkills();
 renderProjects();
 renderCertifications();
 setupNavigation();
+document.documentElement.classList.add("js-ready");
 setupRevealAnimations();
 setupBackToTop();
 setupContactForm();

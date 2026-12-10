@@ -83,8 +83,11 @@ git push -u origin main
 L'URL aura généralement la forme :
 `https://galileekamdem.github.io/NOM-DU-REPOSITORY/`
 
+Ce dépôt peut utiliser GitHub Actions : le workflow `.github/workflows/deploy.yml` publie automatiquement le contenu statique sur GitHub Pages lors d'un push sur `main`.
+
 ## Auteur
 
 **Kevin Maruis Kamdem** — connu professionnellement sous le nom de **Kevin Kamdem**.
 
 - GitHub : https://github.com/galileekamdem
+- LinkedIn : https://www.linkedin.com/in/kevin-maruis-kamdem/
