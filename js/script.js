@@ -17,7 +17,25 @@ const projects = [
   { name:"AWS VPC Networking", status:"Projet documenté", description:"Infrastructure réseau AWS avec séparation des sous-réseaux publics et privés.", architecture:"VPC /16, sous-réseau public avec Internet Gateway, sous-réseau privé avec NAT Gateway et tables de routage.", technologies:["VPC","Subnets","Internet Gateway","NAT Gateway","Route Tables"], repository:"https://github.com/galileekamdem/cr-ation-d-un-VPC-et-2-sous-r-seaux-public-priv-IGW-et-NAT-Gateway", initial:"VPC" },
   { name:"AWS Application Security", status:"Laboratoire pratique", description:"Laboratoire de sécurisation d'une application à travers plusieurs services AWS.", architecture:"WordPress sur EC2 derrière un ALB avec RDS, WAF, Secrets Manager, Inspector, Security Hub et AWS Config.", technologies:["EC2","CloudFormation","WAF","Secrets Manager","Inspector","IAM","Config","Security Hub"], repository:"https://github.com/galileekamdem/S-curiser-une-application-avec-plusieurs-services-AWS", initial:"SEC" },
   { name:"S3 Static Website Hosting with CloudFront", status:"Laboratoire pratique", description:"Hébergement d'un site web statique avec Amazon S3 et CloudFront.", architecture:"Création du bucket, configuration statique, synchronisation des fichiers et distribution CloudFront.", technologies:["S3","CloudFront","IAM","Terraform","AWS CLI"], repository:"https://github.com/galileekamdem/AWS_S3_Static_Website_Hosting_with_CloudFront", initial:"CDN" },
-  { name:"Start Your Docker Journey", status:"Travaux pratiques", description:"Laboratoire autour des fondamentaux de Docker.", architecture:"Travaux pratiques issus du parcours d'introduction à Docker.", technologies:["Docker"], repository:"https://github.com/galileekamdem/Start-your-docker-journey", initial:"DOCK" }
+  {
+    name:"Start Your Docker Journey",
+    status:"Travaux pratiques",
+    description:"Laboratoire autour des fondamentaux de Docker.",
+    architecture:"Travaux pratiques issus du parcours d'introduction à Docker.",
+    technologies:["Docker"],
+    repository:"https://github.com/galileekamdem/Start-your-docker-journey",
+    initial:"DOCK"
+  },
+   {
+    name:"Product Management REST API",
+    status:"API déployée — Live",
+    description:"Conception et déploiement d'une API REST permettant de créer, consulter, modifier, rechercher et supprimer des produits.",
+    architecture:"Architecture backend modulaire avec FastAPI, SQLAlchemy, SQLite, validation Pydantic, tests automatisés Pytest et déploiement cloud sur Render.",
+    technologies:["Python 3.12","FastAPI","SQLAlchemy","SQLite","Pydantic","Pytest","GitHub","Render"],
+    repository:"https://github.com/galileekamdem/product-management-api",
+    demo:"https://product-management-api-69fg.onrender.com/docs",
+    initial:"API"
+  }
 ];
 
 const certifications = [
